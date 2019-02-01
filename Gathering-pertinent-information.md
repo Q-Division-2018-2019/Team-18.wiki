@@ -1,6 +1,9 @@
 1.Sources:
+
 Internet,journals,YouTube videos,patents,books,local shops and online sites
+
 2.Existing solutions:
+
 1. Metaljonica Beach Cleaning machine - Model Series 235S - Beach Cleaner
 Currently, it is the largest puliscispiaggia of our production. Created to meet the needs of those who must clean in a short time very large beaches. And 'much it appreciated by operators already well placed in the field: the most widely used by contractors. Some technical features have enabled us to build a great machine, efficient and agile at the same time. The consolidated experience as experienced operators in the beach facilities, has helped to make a difference. Puliscispiaggia for this, the most suitable combination is that with open field tractors 100-120 hp.
 
@@ -93,6 +96,7 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 8. Micro Servo (Pen Control System): A Servomotor is a rotatory actuator or linear actuator that allows precise control of angular or linear position, velocity and acceleration. The servo circuitry is built right inside the motor unit and has a positionable shaft, which actually is fit with a gear.
 
 **14TH PICTURE**
+# 4. TABLE OF COST ESTIMATION
 Components:	Cost in rupees:
 Aurdino	900-1000
 Mesh	500-600
@@ -103,10 +107,25 @@ Connecting wires	400-500
 Servo motor	300-400
 Total	4500-6000
 
+**END OF TABLE**
 
+5.Observations And Suggestions
+1.	Use conveyor belts instead of tyres to avoid resitance from sand and reduce consumpton of powerand hence  make  it easy to move   
+2.	Use fine mesh which will serve the purpose of collecting the finest of contaminent present on the each 
+3.	The pyramidal shape of the collector will help in converging the waste soon
+4.	Prepare a collector in the shape of a sheet instead of a single arm which will reduce the consumption of time.
+5.	To increase the coverage area and to implement at large scale sector increasing the rpm of motors is advisible
 
+6. Have you gone through any DIY projects?
+Yes,RF Controlled Garbage Cleaners can be a big relief for this task of cleaning garbage from the places like beach. Here this system shown in video is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Chain and sprocket based system transmits the power from the electrical motors to the wheels. The system is driven by a microcontroller powered circuitry PCB. Another PCB consists of directional push buttons used to transmit directional commands through rf. The receiver circuit receives these commands and the microprocessor processes these commands to drive the motors as well as the lifter mechanism motor accordingly. The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
 
+<https://youtu.be/tiD65VBrrRM>
 
+7. Is your information recent enough?
+Ans: Yes 
+
+8. What direct solutions are available for the need statements given or you?
+Ans: No direct solutions are available since this is an large scale issue.
 
 
 
