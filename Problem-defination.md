@@ -42,9 +42,9 @@
 |**Quality of material**|0|0|0|0|***|0|
 ### Rank of objectives
 1.Compact
-2.Speed.
+2.Speed
 3.Battery life
-4.Automatic.
+4.Automatic
 5.Quality of material
 
 
