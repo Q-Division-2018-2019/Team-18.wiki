@@ -47,7 +47,7 @@
 4. Automatic
 5. Quality of material
 
-### ###_ Problem definition version 1.1_
+### _Problem definition version 1.1_
 Design a machine which removes litter cleans the beaches as well. The machine must be compact and speedy. As it is regularly used, should  have a sustainable battery life with good quality of material.
 
 # 1.3 Identify constraints 
