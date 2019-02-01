@@ -46,14 +46,14 @@
 3.Battery life
 4.Automatic
 5.Quality of material
-###_ Problem definition version1.1_
+###_ Problem definition version 1.1_
 Design a machine which removes litter cleans the beaches as well. The machine must be compact and speedy. As it is regularly used, should  have a sustainable battery life with good quality of material.
 
 # 1.3 Identify constraints 
 1.Cost of the prototype should be less than Rs.8,000.
 2.The weight of the prototype should vary in the range of 4kg-5kg.
 3.The prototype must clean atleast 10-15mtrs in a minute.
-### _Problem definition version1.2_
+### _Problem definition version 1.2_
 It should approximately take1 minute to clean area of 10-15 metres. The machine must fetch in the range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg. 
 # 1.4 Establish functions 
 1. The prototype detects obstacle and makes the  necessary decisions.
@@ -61,7 +61,7 @@ It should approximately take1 minute to clean area of 10-15 metres. The machine 
 3.A beep sound is produced as soon as the storage exceeds the limit.
 4.It dumps the waste collected after storage exceeds limit.
 5.There will be two modes of operation to collect wet and dry wastes.
-### _Problem definition version1.3_
+### _Problem definition version 1.3_
 Design a machine which cleans the beach by removing litter. The machine must be compact and considerably swift. Since it is used regularly it should come along with a good battery back up. It should approximately take 1 minute to clean area of 10-15 metres. The machine should cost in the range of Rs.6,000-Rs.8,000.Machine must be build in such a way that it should not exceed more then 5kg. As soon as it detects the wet waste, the prototype will stop immediately. The machine will be able to detect the obstacle and make appropriate decision. There will be two modes of operation to collect wet and dry wastes. A beep sound will be produced as soon as the storage capacity exceeds the limit and dumps the waste at a particular place.
 
 
