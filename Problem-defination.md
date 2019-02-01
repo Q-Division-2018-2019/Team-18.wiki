@@ -32,3 +32,17 @@
 |3|Speed|
 |4|Battery life|
 |5|Quality of material|
+# 1.2 Prioritize the identified design objectives
+|_**Objectives**_|Compact|Speed|Battery life|Automatic|Quality of material|_**Total**_|
+|-|-|-|-|-|-|-|
+|**Comapct**|***|1|1|1|1|4|
+|**Speed**|0|***|1|1|1|3|
+|**Battery life**|0|0|***|1|1|2|
+|**Automatic**|0|0|0|***|1|1|
+|**Quality of material**|0|0|0|0|***|0|
+### Rank of objectives
+1.Compact
+2.Battery life
+
+
+
