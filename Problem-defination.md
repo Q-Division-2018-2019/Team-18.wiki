@@ -14,6 +14,7 @@
 |11.How much storage capacity you want?|Yes|
 |12.Should it segregate dry and wet waste?|Yes|
 |13.Should it respond to the obstacle?|Yes|
+### Information obtained through basic servey and customer interaction
 
 
 
