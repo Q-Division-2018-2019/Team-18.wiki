@@ -25,3 +25,10 @@
 
 # 1.1 Client’s objectives
 ## List of design objectives
+|Sl.no|Objectives|
+|-|-|
+|1|Compact|
+|2|Automatic|
+|3|Speed|
+|4|Battery life|
+|5|Quality of material|
