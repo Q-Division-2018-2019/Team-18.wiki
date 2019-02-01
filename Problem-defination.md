@@ -14,3 +14,14 @@
 |11.How much storage capacity you want?|Yes|
 |12.Should it segregate dry and wet waste?|Yes|
 |13.Should it respond to the obstacle?|Yes|
+
+
+
+|Observation and form lit.Survey|Requirements|
+|-|-|
+|1.As the machine is expected to reduce human effort.|The prototype must be made portable and compact.|
+|2.The machine is expected to clean maximum area in the minimum time possible.|The speed of the prototype should be enough to clean 10-15 metres in a minute.|
+|3.Based on the cost of competing products in market.|Cost of the machine should be between Rs.6000 to Rs.8000.|
+
+# 1.1 Client’s objectives
+## List of design objectives
