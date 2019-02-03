@@ -1,9 +1,8 @@
 # Need statement:Beach cleaning bot
 
-  **Designers**:Varun Bohara<br>
-                Satwik Mudugal<br>
-                Shivani Channagoudra<br>
-                Riya Shettar
+  **Designers**: Varun Bohara,   Satwik Mudugal ,Shivani Channagoudra ,Riya Shettar
+                
+                
 
   **Client**:Ms.Jyoti Gadad
 
