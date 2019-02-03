@@ -56,7 +56,7 @@ Design a machine which removes litter cleans the beaches as well. The machine mu
 2. The weight of the prototype should vary in the range of 4kg-5kg.
 3. The prototype must clean atleast 10-15mtrs in a minute.
 ### _Problem definition version 1.2_
-It should approximately take1 minute to clean area of 10-15 metres. The machine must fetch in the range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg. 
+Design a machine which removes litter cleans the beaches as well. The machine must be compact and speedy. As it is regularly used, should  have a sustainable battery life with good quality of material.It should approximately take 1 minute to clean area of 10-15 metres. The machine must fetch in the range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg. 
 # 1.4 Establish functions 
 1. The prototype detects obstacle and makes the  necessary decisions.
 2. To clean large area, the speed of the motor is to be increased.
