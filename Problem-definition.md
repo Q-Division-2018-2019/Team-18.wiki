@@ -1,4 +1,12 @@
 # Need statement:Beach cleaning bot
+
+  Designers:Varun Bohara<br>
+            Satwik Mudugal<br>
+            Shivani Channagoudra<br>
+            Riya Shettat
+
+  Client:Ms.Jyoti Gadad
+
 |Questions such as|Answers|
 |-|-|
 |1.How will the beach cleaning bot be used?|To clean trash in the beaches|
