@@ -44,28 +44,27 @@
 # 1.2 Prioritize the identified design objectives
 |_**Objectives**_|Rate of cleaning|Self movable|Low maintenance|Long lasting battery|Quality of material|_**Total**_|
 |-|-|-|-|-|-|-|
-|**Rate of cleaning **|***|1|1|1|1|4|
+|**Rate of cleaning**|***|1|1|1|1|4|
 |**Self movable**|0|***|1|1|1|3|
 |**Low maintenance**|0|0|***|1|1|2|
 |**Long lasting battery**|0|0|0|***|1|1|
 |**Quality of material**|0|0|0|0|***|0|
 ### Rank of objectives
-1. Compact
-2. Speed
-3. Battery life
-4. Automatic
+1. Rate of cleaning.
+2. Self movable
+3. Low maintenance
+4. Long lasting battery.
 5. Quality of material
 
 ### _Problem definition version 1.1_
-Design a machine which removes litter cleans the beaches as well. The machine must be compact and speedy. As it is regularly used, should  have a sustainable battery life with good quality of material.
-
+Design a self movable machine with high rate of cleaning under low maintenance,which has a long lasting battery along with good quality material.
 # 1.3 Identify constraints 
 1. Cost of the prototype should be less than Rs.8,000 (approximately).
 2. The weight of the prototype should vary in the range of 4kg-5kg(approximately).
 3. It should have atleast 0.5-1 kg storage capacity.
-4. Heat of the device.
+4. The dimensions of the machine should be approximately 12:15:8(inches)
 ### _Problem definition version 1.2_
-Design a machine which removes litter cleans the beaches as well. The machine must be compact and speedy. As it is regularly used, should  have a sustainable battery life with good quality of material.The machine must fetch in the range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.Besides usage of the components which do not heat up the device easily the device should also have flexible robotic arms.
+Design a self movable machine with high rate of cleaning under low maintenance,which has a long lasting battery along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.
 # 1.4 Establish functions 
 1. The prototype detects obstacle and makes the  necessary decisions.
 2. To clean large area, the speed of the motor is to be increased.
