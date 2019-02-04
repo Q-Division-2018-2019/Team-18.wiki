@@ -50,12 +50,6 @@ o	Secondly, mechanical raking beach cleaners typically weigh less than other bea
 
 <http://www.beachcleaner.com/uploads/5/8/9/9/5899959/published/1326128864.jpg?1508274276>
 
-## 6. Garbage Collection Robot on the Beach using Wireless Communications:
-
-![](https://user-images.githubusercontent.com/46937115/52144614-d73abc00-2684-11e9-889d-f226849f079b.png)
-
-<http://ipcbee.com/vol66/019-IEEA2014-A044.pdf>
-
 
 # 3. Components or parts used:
 
