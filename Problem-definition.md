@@ -71,7 +71,7 @@ Design a machine which removes litter cleans the beaches as well. The machine mu
 3. A beep sound is produced as soon as the storage exceeds the limit.
 4. It dumps the waste collected after storage exceeds limit.
 5. There will be two modes of operation to collect wet and dry wastes.
-6.The prototype must clean atleast 10-15mtrs in a minute.
+6. The prototype must clean atleast 10-15mtrs in a minute.
 ### _Problem definition version 1.3_
 Design a machine which cleans the beach by removing litter. The machine must be compact and considerably swift. Since it is used regularly it should come along with a good battery back up.The machine should cost in the range of Rs.6,000-Rs.8,000.Machine must be build in such a way that it should not exceed more then 5kg. As soon as it detects the wet waste, the prototype will stop immediately. The machine will be able to detect the obstacle and make appropriate decision. There should be two modes of operation to collect wet and dry wastes.It should approximately take 1 minute to clean area of 10-15 metres. A beep sound will be produced as soon as the storage capacity exceeds the limit and dumps the waste at a particular place.
 
