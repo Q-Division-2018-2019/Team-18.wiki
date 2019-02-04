@@ -63,8 +63,9 @@ o	Secondly, mechanical raking beach cleaners typically weigh less than other bea
 
 ![](https://user-images.githubusercontent.com/46937115/52144693-123cef80-2685-11e9-82f0-aed908d54c78.png)
 
-**2. Conveyor Belt**: It is the locomotive part of the machine. Conveyor systems, often called conveyor belts, work by using two pulleys that continually loop over the material that rotates over them. This is done with endless procession of hooks, gears, buckets, and a wide rubber belt. The belt is then supported by a series of rollers along the path. The rollers in the center of the device prevents the conveyor from sagging in the middle while it is carrying a load.
-Vertical conveyors and other types of conveyor systems are able to move a wide range of goods and products in a multi-directional pattern. They are usually equipped with load transporting platforms and drive chains. Conveyor systems are also made in a wide variety of sizes and configurations.
+**2. Continuous track**: It is the locomotive part of the machine.Continuous track, also called tank tread[1] or caterpillar track, is a system of vehicle propulsion in which a continuous band of treads or track plates is driven by two or more wheels. This band is typically made of modular steel plates in the case of military vehicles and heavy equipment, or synthetic rubber reinforced with steel wires in the case of lighter agricultural or construction vehicles.
+
+The large surface area of the tracks distributes the weight of the vehicle better than steel or rubber tyres on an equivalent vehicle, enabling a continuous tracked vehicle to traverse soft ground with less likelihood of becoming stuck due to sinking.
 
 ![](https://user-images.githubusercontent.com/46937115/52144721-22ed6580-2685-11e9-8190-eb4d71cdb07b.jpg)
 
@@ -102,7 +103,7 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 |-|-|
 |Aurdino|900-1000|
 |Mesh|500-600|
-|Conveyor belts|1000-1500|
+|Continuous tracks|1000-1500|
 |Motors|400-500|
 |Pulley|1000-1500|
 |Connecting wires|400-500|
@@ -110,7 +111,7 @@ A Stepper Motor or a Step Motor is a brushless DC electric motor that divides a 
 |Total|4500-6000|
 
 # 5. Observations And Suggestions
-1.	Use conveyor belts instead of tyres to avoid resitance from sand and reduce consumpton of powerand hence  make  it easy to move   
+1.	Use continuous tracks instead of tyres to avoid resitance from sand and reduce consumpton of power and hence  make  it easy to move and also avoid sinking.
 2.	Use fine mesh which will serve the purpose of collecting the finest of contaminent present on the each 
 3.	The pyramidal shape of the collector will help in converging the waste soon
 4.	Prepare a collector in the shape of a sheet instead of a single arm which will reduce the consumption of time.
