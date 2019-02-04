@@ -9,7 +9,7 @@
 
 |Questions such as|Answers|
 |-|-|
-|1.How will the beach cleaning bot be used?|To clean trash in the beaches|
+|1.Should the bot have heat resistive components?|Yes|
 |2.How much can it cost?|Rs.6000-Rs.8,000|
 |3.Should it notify if the container is full?|Yes|
 |4.What should be the battery life?|25,000-30,000mAh|
@@ -20,8 +20,10 @@
 |9.What maximum weight that a bot can be?|5kg|
 |10.Do you want the waste to be dumped after collecting it?|Yes|
 |11.How much storage capacity you want?|Yes|
-|12.Should it segregate dry and wet waste?|Yes|
+|12.What is the storage capacity of the bot?|0.5kg-1kg|
 |13.Should it respond to the obstacle?|Yes|
+|14.
+|15.
 ### Information obtained through basic servey and customer interaction
 
 
@@ -60,19 +62,21 @@
 Design a machine which removes litter cleans the beaches as well. The machine must be compact and speedy. As it is regularly used, should  have a sustainable battery life with good quality of material.
 
 # 1.3 Identify constraints 
-1. Cost of the prototype should be less than Rs.8,000.
-2. The weight of the prototype should vary in the range of 4kg-5kg.
-3. 
+1. Cost of the prototype should be less than Rs.8,000 (approximately).
+2. The weight of the prototype should vary in the range of 4kg-5kg(approximately).
+3. Flexible robotic arms.
+4. It should have atleast 0.5-1 kg storage capacity.
+5. Heat of the device.
 ### _Problem definition version 1.2_
-Design a machine which removes litter cleans the beaches as well. The machine must be compact and speedy. As it is regularly used, should  have a sustainable battery life with good quality of material.The machine must fetch in the range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg. 
+Design a machine which removes litter cleans the beaches as well. The machine must be compact and speedy. As it is regularly used, should  have a sustainable battery life with good quality of material.The machine must fetch in the range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.Besides usage of the components which do not heat up the device easily the device should also have flexible robotic arms.
 # 1.4 Establish functions 
 1. The prototype detects obstacle and makes the  necessary decisions.
 2. To clean large area, the speed of the motor is to be increased.
 3. A beep sound is produced as soon as the storage exceeds the limit.
 4. It dumps the waste collected after storage exceeds limit.
 5. There will be two modes of operation to collect wet and dry wastes.
-6. The prototype must clean atleast 10-15mtrs in a minute.
+6.The prototype must clean atleast 10-15mtrs in a minute(approximately).
 ### _Problem definition version 1.3_
-Design a machine which cleans the beach by removing litter. The machine must be compact and considerably swift. Since it is used regularly it should come along with a good battery back up.The machine should cost in the range of Rs.6,000-Rs.8,000.Machine must be build in such a way that it should not exceed more then 5kg. As soon as it detects the wet waste, the prototype will stop immediately. The machine will be able to detect the obstacle and make appropriate decision. There should be two modes of operation to collect wet and dry wastes.It should approximately take 1 minute to clean area of 10-15 metres. A beep sound will be produced as soon as the storage capacity exceeds the limit and dumps the waste at a particular place.
+Design a machine which cleans the beach by removing litter. The machine must be compact and considerably swift. Since it is used regularly it should come along with a good battery back up.The machine should cost in the range of Rs.6,000-Rs.8,000.Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.Besides usage of the components which do not heat up the device easily the device should also have flexible robotic arms.As soon as it detects the wet waste, the prototype will stop immediately. The machine will be able to detect the obstacle and make appropriate decision. There should be two modes of operation to collect wet and dry wastes.It should approximately take 1 minute to clean area of 10-15 metres. A beep sound will be produced as soon as the storage capacity exceeds the limit and dumps the waste at a particular place.
 
 
