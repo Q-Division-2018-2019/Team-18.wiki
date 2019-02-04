@@ -17,7 +17,7 @@
 |6.What size you want it to be made?|Around 12:15:8|
 |7.What type of material can the bot be made of material?|Aluminium|
 |8.Should it be automated for the waste it collects?|Yes|
-|9.What maximum weight that a bot can be?|5kg|
+|9.At maximum level, how heavy you want the device to be?|5kg|
 |10.Do you want the waste to be dumped after collecting it?|Yes|
 |11.What is the storage capacity of the bot?|0.5kg-1kg|
 |12.Do you want the bot to store the wet and dry waste seprately.|Yes|
