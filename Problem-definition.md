@@ -9,21 +9,19 @@
 
 |Questions such as|Answers|
 |-|-|
-|1.Should the bot have heat resistive components?|Yes|
+|1.What should be the battery life|25,000-30,000mAh|
 |2.How much can it cost?|Rs.6000-Rs.8,000|
-|3.Should it notify if the container is full?|Yes|
-|4.What should be the battery life?|25,000-30,000mAh|
-|5.Should it be automatic?|Yes|
+|3.Should it notify if the container is out of storage?|Yes|
+|4.Should the bot have heat resistive components?|Yes|
+|5.Should it respond to the obstacle?|Yes|
 |6.What size you want it to be made?|Around 12:15:8|
 |7.What type of material can the bot be made of material?|Aluminium|
 |8.Should it be automated for the waste it collects?|Yes|
 |9.What maximum weight that a bot can be?|5kg|
 |10.Do you want the waste to be dumped after collecting it?|Yes|
-|11.How much storage capacity you want?|Yes|
-|12.What is the storage capacity of the bot?|0.5kg-1kg|
-|13.Should it respond to the obstacle?|Yes|
-|14.
-|15.
+|11.What is the storage capacity of the bot?|0.5kg-1kg|
+|12.Do you want the bot to store the wet and dry waste seprately.|Yes|
+
 ### Information obtained through basic servey and customer interaction
 
 
