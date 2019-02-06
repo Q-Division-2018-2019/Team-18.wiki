@@ -66,7 +66,7 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 ### _Problem definition version 1.2_
 Design a self movable machine with high rate of cleaning under low maintenance,which has a long lasting battery along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.
 # 1.4 Establish functions 
-1. The prototype detects obstacle and makes the  necessary decisions.
+1. The machine detects obstacle and makes the  necessary decisions.
 2. The machine will notify once it is out of storage.
 3. It dumps the waste collected after storage capacity exceeds limit.
 4. There will be two modes of operation to collect wet and dry wastes.
