@@ -5,15 +5,18 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 |Input|Output|
 |-|-|			
 |1.Code|Automatic movement of the components/arms|
-|2.Energy(Power Supply)|Collection and deposition of the waste|
-|3.Motor|Movement of the components in desired motion with respect to degree of freedom|
+|2.Energy (Power Supply)|Collection and deposition of the waste|
+|3.Motor|Movement of the components in desired motion with respect to degree of freedoms|
 
-## Glass box representation of the above system:
-### Functions:-
+![](https://user-images.githubusercontent.com/46937115/52499182-d8c63000-2c00-11e9-9252-5e703cd571bd.JPG)
+
+# Glass box representation of the system:
+## Functions:-
 1. The machine detects obstacle and makes the  necessary decisions.
 * Sense
 * Stop
 * Move right/Left
+
 2. The machine will notify once it is out of storage.
 * Sensing the level
 * Notify.
@@ -25,15 +28,15 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 4.There will be two modes of operation to collect wet and dry wastes.
 * Collect the waste
 * Sense
+
 5. The machine must clean at least 10-15 sq.mtrs in a minute(approximately).
 * Covers particular area.
-* Stops and waits for the command
-### 
+* Stops and waits for the command.
 
-## Morphological Chart			
+# Morphological Chart			
 |Function|Mean1|Mean2|Mean3|Mean4
 |-|-|-|-|-|
-|Collecting|Arms(picK)|Conveyer Belt|Shoveling|Pyramidal Mesh
+|Collecting|Arms|Conveyer Belt|Shoveling|Pyramidal Mesh
 |Sense|Capacitive Sensors|Moisture Sensors|Proximity Sensors|Ultrasonic Sensors|
 |Notify|Buzzer|Light|Message|Switch off|
 |Waits for the command|Manually|Coding|Mechanical set-up|Remote control|
