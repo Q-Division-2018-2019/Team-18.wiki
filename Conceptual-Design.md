@@ -11,21 +11,23 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 ## Glass box representation of the above system:
 ### Functions:-
 1. The machine detects obstacle and makes the  necessary decisions.
-1.Sense
-2.Stop
-3.Move right/Left
-2.The machine will notify once it is out of storage.
-1.Sensing the level
-2.Notify
-3. It dumps the waste collected after storage capacity exceeds limit.
-1.It will empty the carrier.
-2.Gets back to the process
+* Sense
+* Stop
+* Move right/Left
+2. The machine will notify once it is out of storage.
+* Sensing the level
+* Notify.
+
+3.It dumps the waste collected after storage capacity exceeds limit.
+* It will empty the carrier.
+* Gets back to the process
+
 4.There will be two modes of operation to collect wet and dry wastes.
-1.Collect the waste
-2.Sense
+* Collect the waste
+* Sense
 5. The machine must clean at least 10-15 sq.mtrs in a minute(approximately).
-1.Covers particular area.
-2.Stops and waits for the command
+* Covers particular area.
+* Stops and waits for the command
 ### 
 
 ## Morphological Chart			
