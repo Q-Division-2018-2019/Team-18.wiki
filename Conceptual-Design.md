@@ -1,6 +1,7 @@
 # Problem Definition
 Design a self movable machine with high rate of cleaning under low maintenance,which has a long lasting battery along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.As soon as the machine detects the obstacles it will make necessary decisions and shall also notify when it is out of storage. Besides dumping the waste collected after storage capacity exceeds limit, the machine shall also work in two modes. The machine should be able to clean around 10-15 sq.mtrs at a stretch within a minute.
 
+## List the Inputs and Outputs of the system and represent black box model:
 |Input|Output|
 |-|-|			
 |1.Code|Automatic movement of the components/arms|
@@ -8,7 +9,7 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 |3.Motor|Movement of the components in desired motion with respect to degree of freedom|
 
 
-				
+## Morphological Chart			
 |Function|Mean1|Mean2|Mean3|Mean4
 |-|-|-|-|-|
 |Collecting|Arms(picK)|Conveyer Belt|Shoveling|Pyramidal Mesh
