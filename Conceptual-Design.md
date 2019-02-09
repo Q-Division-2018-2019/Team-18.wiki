@@ -48,3 +48,4 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 ![](https://user-images.githubusercontent.com/46882703/52519663-d7d6e200-2c84-11e9-9dd6-f382de793980.PNG)
 
 ## Conceptual Design 2
+![](https://user-images.githubusercontent.com/46882703/52519689-503da300-2c85-11e9-81fa-7c21907999d6.PNG)
