@@ -9,6 +9,7 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 |3.Motor|Movement of the components in desired motion with respect to degree of freedoms|
 
 ![](https://user-images.githubusercontent.com/46882703/52517896-7f91e700-2c68-11e9-9cb1-09a6c8804183.PNG)
+![](https://user-images.githubusercontent.com/46882703/52519187-8d9e3280-2c7d-11e9-9adb-28d57cfc5332.PNG)
 
 # Glass box representation of the system:
 ## Functions:-
