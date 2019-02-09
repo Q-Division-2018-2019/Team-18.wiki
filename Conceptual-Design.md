@@ -43,3 +43,8 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 |Waits for the command|Manually|Coding|Mechanical set-up|Remote control|
 |Unloading|By inclining the container|Hydraulic lifting|Conveyer Belt|Replacing the container|
 
+
+## Conceptual Design 1
+![](https://user-images.githubusercontent.com/46882703/52519663-d7d6e200-2c84-11e9-9dd6-f382de793980.PNG)
+
+## Conceptual Design 2
