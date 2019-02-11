@@ -1,26 +1,27 @@
 # Problem Definition
-Design a self movable machine with high rate of cleaning under low maintenance,which has a long lasting battery along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.As soon as the machine detects the obstacles it will make necessary decisions and shall also notify when it is out of storage. Besides dumping the waste collected after storage capacity exceeds limit, the machine shall also work in two modes. The machine should be able to clean around 10-15 sq.mtrs at a stretch within a minute.
+Design a self movable machine with high rate of cleaning ,which has a long lasting battery life of around 2hours along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.As soon as the machine detects the obstacles it will make necessary decisions and shall also notify when it is out of storage. Besides dumping the waste collected after storage capacity exceeds the limit, the machine shall also work in two modes(Wet,Dry).The machine should be able to clean around 10-15 sq.mtrs at a stretch within a minute.
 
 ## List the Inputs and Outputs of the system and represent black box model:
 |Input|Output|
 |-|-|			
-|1.Code|Automatic movement of the components/arms|
+|1.User Input|Automatic movement of the components/arms|
 |2.Energy (Power Supply)|Collection and deposition of the waste|
-|3.Motor|Movement of the components in desired motion with respect to degree of freedoms|
+|3.Waste|Movement of the components in desired motion with respect to degree of freedoms|
 
-![](https://user-images.githubusercontent.com/46882703/52517896-7f91e700-2c68-11e9-9cb1-09a6c8804183.PNG)
-![](https://user-images.githubusercontent.com/46882703/52519187-8d9e3280-2c7d-11e9-9adb-28d57cfc5332.PNG)
+#PICTURES
 
 # Glass box representation of the system:
 ## Functions:-
 1. The machine detects obstacle and makes the  necessary decisions.
 * Sense
-* Stop
-* Move right/Left
+* Notification
+* Make necessary decisions.
 
 2. The machine will notify once it is out of storage.
 * Sensing the level
-* Notify.
+* Notification.
+* Dumping
+* Get's
 
 3.It dumps the waste collected after storage capacity exceeds limit.
 * It will empty the carrier.
