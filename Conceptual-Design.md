@@ -23,17 +23,14 @@ Design a self movable machine with high rate of cleaning ,which has a long lasti
 * Dumping
 * Gets back to the process
 
-3.It dumps the waste collected after storage capacity exceeds limit.
-* It will empty the carrier.
+3.Taking User Input
+* Allows the input to select the modes of operation(Wet,Dry).
 * Gets back to the process
 
-4.There will be two modes of operation to collect wet and dry wastes.
-* Collect the waste
-* Sense
-
-5. The machine must clean at least 10-15 sq.mtrs in a minute(approximately).
-* Covers particular area.
-* Stops and waits for the command.
+4.Collecting
+* Collects the garbage for selected area.
+* Stop.
+* Waits for the user's command.
 
 # Morphological Chart			
 |Function|Mean1|Mean2|Mean3|Mean4
