@@ -1,12 +1,12 @@
 # Problem Definition
-Design a self movable machine with high rate of cleaning ,which has a long lasting battery life of around 2hours along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.As soon as the machine detects the obstacles it will make necessary decisions and shall also notify when it is out of storage. Besides dumping the waste collected after storage capacity exceeds the limit, the machine shall also work in two modes(Wet,Dry).The machine should be able to clean around 10-15 sq.mtrs at a stretch within a minute.
+Design a self movable machine with high rate of cleaning ,which has a long lasting battery life of around 2 hours along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5 kg and have atleast 0.5-1kg of storage.As soon as the machine detects the obstacles it will make necessary decisions and shall also notify when it is out of storage. Besides dumping the waste collected after storage capacity exceeds the limit, the machine shall also work in two modes(Wet,Dry).The machine should be able to clean around 10-15 sq.mtrs at a stretch within a minute.
 
 ## List the Inputs and Outputs of the system and represent black box model:
 |Input|Output|
 |-|-|			
 |1.User Input|Automatic movement of the components/arms|
 |2.Energy (Power Supply)|Collection and deposition of the waste|
-|3.Waste|Movement of the components in desired motion with respect to degree of freedoms|
+|3.Waste|Deposition of the waste in their respective components|
 
 #PICTURES
 
