@@ -9,7 +9,7 @@ Design a self movable machine with high rate of cleaning ,which has a long lasti
 |3.Motor|Movement of arms|
 
 #![](https://user-images.githubusercontent.com/46882703/52644056-2f36b580-2f04-11e9-9581-2e28cd4c5efd.png)
-
+![](https://user-images.githubusercontent.com/46882703/52646207-5beccc00-2f08-11e9-9415-84d5a9ec5150.PNG)
 # Glass box representation of the system:
 ## Functions:-
 1. The machine detects obstacle and makes the  necessary decisions.
@@ -21,7 +21,7 @@ Design a self movable machine with high rate of cleaning ,which has a long lasti
 * Sensing the level
 * Notification.
 * Dumping
-* Get's
+* Gets back to the process
 
 3.It dumps the waste collected after storage capacity exceeds limit.
 * It will empty the carrier.
