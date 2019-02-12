@@ -6,9 +6,9 @@ Design a self movable machine with high rate of cleaning ,which has a long lasti
 |-|-|			
 |1.User Input|Automatic movement of the components/arms|
 |2.Energy (Power Supply)|Collection and deposition of the waste|
-|3.Waste|Deposition of the waste in their respective components|
+|3.Motor|Movement of arms|
 
-#PICTURES
+#![](https://user-images.githubusercontent.com/46882703/52644056-2f36b580-2f04-11e9-9581-2e28cd4c5efd.png)
 
 # Glass box representation of the system:
 ## Functions:-
