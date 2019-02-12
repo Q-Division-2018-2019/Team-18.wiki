@@ -53,3 +53,6 @@ Design a self movable machine with high rate of cleaning ,which has a long lasti
 
 ## Conceptual Design 3
 ![](https://user-images.githubusercontent.com/46937115/52535280-43e34400-2d72-11e9-8e30-d1b1593f2457.JPG)
+
+## Conceptual Design 4
+![](https://user-images.githubusercontent.com/46882703/52641412-c6990a00-2efe-11e9-9bb4-cc71c89c2124.PNG)
