@@ -13,7 +13,7 @@ Design a self movable machine with high rate of cleaning ,which has a long lasti
 ![](https://user-images.githubusercontent.com/46882703/52646207-5beccc00-2f08-11e9-9415-84d5a9ec5150.PNG)
 # Glass box representation of the system:
 ## Functions:-
-1. The machine detects obstacle and makes the  necessary decisions.
+1. The machine detects obstacle and makes the  necessary decision.
 * Sense
 * Notification
 * Make necessary decisions.
