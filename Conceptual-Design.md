@@ -13,20 +13,20 @@ Design a self movable machine with high rate of cleaning ,which has a long lasti
 ![](https://user-images.githubusercontent.com/46882703/52687964-208ae580-2f7a-11e9-9eed-294b4e874585.PNG)
 # Glass box representation of the system:
 ## Functions:-
-1. The machine detects obstacle and makes the  necessary decision.
+
+1..Taking User Input
+* Allows the user to use the machine in two modes
+* Deposition in respective sections
+
+2. Detection
 * Sense
 * Notification
-* Make necessary decisions.
+* Stop and buzzer to notify
 
-2. The machine will notify once it is out of storage.
+3. The machine will notify once it is out of storage.
 * Sensing the level
 * Notification.
 * Dumping
-* Gets back to the process
-
-3.Taking User Input
-* Allows the input to select the modes of operation(Wet,Dry).
-* Gets back to the process
 
 4.Collecting
 * Collects the garbage for selected area.
