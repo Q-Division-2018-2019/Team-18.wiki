@@ -38,9 +38,9 @@ Design a self movable machine with high rate of cleaning ,which has a long lasti
 |-|-|-|-|-|
 |Collecting|Arms|Conveyer Belt|Shoveling|Pyramidal Mesh
 |Sense|Capacitive Sensors|Moisture Sensors|Proximity Sensors|Ultrasonic Sensors|
-|Notify|Buzzer|Light|Message|Switch off|
-|Waits for the command|Manually|Coding|Mechanical set-up|Remote control|
-|Unloading|By inclining the container|Hydraulic lifting|Conveyer Belt|Replacing the container|
+|Notify|Buzzer|Light|Message|Stay in place|
+|Waits for the command|Manually|Button/Switches|Mechanical set-up|Remote control|
+|Dumping the waste|By inclining the container|Hydraulic lifting|Conveyer Belt|Replacing the container|
 
 
 ## Conceptual Design 1
