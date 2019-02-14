@@ -16,22 +16,21 @@ Design a self movable machine with high rate of cleaning which is easy to use,wh
 
 1..Taking User Input
 * Allows the user to use the machine in two modes
-* Deposition in respective sections
 
 2. Detection
 * Sense
 * Notification
 * Stop and buzzer to notify
 
-3. The machine will notify once it is out of storage.
+3.Collecting
+* Collects the garbage from the selected area.
+* Stop.
+* Waits for the user's command.
+
+4. The machine will notify once it is out of storage.
 * Sensing the level
 * Notification.
 * Dumping
-
-4.Collecting
-* Collects the garbage for selected area.
-* Stop.
-* Waits for the user's command.
 
 # Morphological Chart			
 |Function|Mean1|Mean2|Mean3|Mean4
