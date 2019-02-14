@@ -38,7 +38,7 @@
 |-|-|
 |1|Rate of cleaning|
 |2|Self Movable|
-|3|Low maintainence|
+|3|Ease of use|
 |4|Long lasting battery|
 |5|Quality of material|
 # 1.2 Prioritize the identified design objectives
@@ -46,18 +46,18 @@
 |-|-|-|-|-|-|-|
 |**Rate of cleaning**|***|1|1|1|1|4|
 |**Self movable**|0|***|1|1|1|3|
-|**Low maintenance**|0|0|***|1|1|2|
+|**Ease of use**|0|0|***|1|1|2|
 |**Long lasting battery**|0|0|0|***|1|1|
 |**Quality of material**|0|0|0|0|***|0|
 ### Rank of objectives
 1. Rate of cleaning.
 2. Self movable
-3. Low maintenance
-4. Long lasting battery.
+3. Ease of use
+4. Long lasting battery
 5. Quality of material
 
 ### _Problem definition version 1.1_
-Design a self movable machine with high rate of cleaning under low maintenance,which has a long lasting battery along with good quality material.
+Design a self movable machine with high rate of cleaning which is easy to use,which has a long lasting battery along with good quality material.
 # 1.3 Identify constraints 
 1. Cost of the prototype should be less than Rs.8,000 (approximately).
 2. The weight of the prototype should vary in the range of 4kg-5kg(approximately).
@@ -72,5 +72,5 @@ Design a self movable machine with high rate of cleaning under low maintenance,w
 4. There will be two modes of operation to collect wet and dry wastes.
 5. The machine must clean at least 10-15 sq.mtrs in a minute(approximately).
 ### _Problem definition version 1.3_
-Design a self movable machine with high rate of cleaning under low maintenance,which has a long lasting battery along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.As soon as the machine detects the obstacles it will make necessary decisions and shall also notify when it is out of storage. Besides dumping the waste collected after storage capacity exceeds limit, the machine shall also work in two modes. The machine should be able to clean around 10-15 sq.mtrs at a stretch within a minute.
+Design a self movable machine with high rate of cleaning under which is easy to use,which has a long lasting battery along with good quality material.The machine should cost in range of Rs.6,000-Rs.8,000. Machine must be build in such a way that it should not exceed more then 5kg and have atleast 0.5-1kg of storage.As soon as the machine detects the obstacles it will make necessary decisions and shall also notify when it is out of storage. Besides dumping the waste collected after storage capacity exceeds limit, the machine shall also work in two modes. The machine should be able to clean around 10-15 sq.mtrs at a stretch within a minute.
 
