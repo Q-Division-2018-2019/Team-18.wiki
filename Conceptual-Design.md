@@ -10,7 +10,8 @@ Design a self movable machine with high rate of cleaning which is easy to use,wh
 
 ![](https://user-images.githubusercontent.com/46882703/52683497-01d02300-2f69-11e9-9434-1a9e1dca76db.PNG)
 ![](https://user-images.githubusercontent.com/46882703/52683331-84a4ae00-2f68-11e9-9720-50fe645f316b.PNG)
-![](https://user-images.githubusercontent.com/46882703/52687964-208ae580-2f7a-11e9-9eed-294b4e874585.PNG)
+![](https://user-images.githubusercontent.com/46882703/52838755-bb6df600-3119-11e9-8a1b-a5e6cb312e5d.PNG)
+
 # Glass box representation of the system:
 ## Functions:-
 
