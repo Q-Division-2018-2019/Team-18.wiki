@@ -1,17 +1,26 @@
 # Below are the identified and prioritized objective:
-1. 
-2. 
-3.
-4.
-5.
+1. Rate of cleaning.
+2. Self movable
+3. Ease of use
+4. Long lasting battery
+5. Quality of material(Use of Standard Parts)
+
+# Assigning Weightage for the stated Objectives:
+|Objectives|Weightage|
+|-|-|
+|Rate of cleaning|9|
+|Self movable|8|
+|Ease of use|7|
+|Long lasting battery|6|
+|Quality of material|6|
 # PUGH Chart:
-|Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
+|Objectives|Weightage|Conveyer|Pyramidal Mesh|Four arm bot|Shovel with Conveyer|
 |-|-|-|-|-|-|
-|||||||
-|||||||
-|||||||
-|||||||
-|||||||
+|Rate of cleaning|9|Datum|-|-|+|
+|Self movable|8|Datum|-|+|+|
+|Ease of use|7|Datum|+|-|++|
+|Long lasting Battery|6|Datum|+|--|-|
+|Quality of Marerial|6|Datum|+|--|+|
 |_+SCORE_||||||
 |_-SCORE_||||||
 |_TOTAL_||||||
