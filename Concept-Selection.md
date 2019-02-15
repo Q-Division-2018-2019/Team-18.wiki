@@ -20,51 +20,51 @@
 |Self movable|8|Datum|-|+|+|
 |Ease of use|7|Datum|+|-|++|
 |Long lasting Battery|6|Datum|+|--|-|
-|Quality of Marerial|6|Datum|+|--|+|
-|_+SCORE_||||||
-|_-SCORE_||||||
-|_TOTAL_||||||
+|Quality of Marerial|6|Datum|++|--|+|
+|_+SCORE_||0|25|8|37|
+|_-SCORE_||0|17|40|6|
+|_TOTAL_||0|8|-32|31|
 # The best concept selected is:
 
-**Design idea no.:**1
+Conveyer
 
 |Objectives|Score given|Justification|
 |-|-|-|
-||||
-||||
-||||
-||||
-||||
+|Rate of cleaning|0|***|
+|Self movable|0|***|
+|Ease of use|0|***|
+|Long lasting battery|0|***|
+|Quality of material|0|***|
 
-**Design idea no.:**2
-
-|Objectives|Score given|Justification|
-|-|-|-|
-||||
-||||
-||||
-||||
-||||
-
-**Design idea no.:**3
+Pyramidal Mesh
 
 |Objectives|Score given|Justification|
 |-|-|-|
-||||
-||||
-||||
-||||
-||||
+|Rate of cleaning|-9|Single arm associated with many task|
+|Self movable|-8|Usage of tyres hinders the speed|
+|Ease of use|+7||
+|Long lasting battery|+6||
+|Quality of material|+12||
 
-**Design idea no.:**4
+Four arm bot
 
 |Objectives|Score given|Justification|
 |-|-|-|
-||||
-||||
-||||
-||||
-||||
+|Rate of cleaning|-9||
+|Self movable|+8||
+|Ease of use|-7||
+|Long lasting battery|-12||
+|Quality of material|-12||
+
+Conveyer with shovel
+
+|Objectives|Score given|Justification|
+|-|-|-|
+|Rate of cleaning|+9||
+|Self movable|+8||
+|Ease of use|+14||
+|Long lasting battery|-6||
+|Quality of material|+6||
 
 
 
