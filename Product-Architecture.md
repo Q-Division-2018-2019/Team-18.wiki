@@ -1,19 +1,30 @@
 # Identified sub systems list:
 |Sl.no|Sub System name|
 |-|-|
-|1||
-|2||
-|3||
-|4||
+|1|Detection|
+|2|Collecting|
+|3|Depositing|
+|4|Storage|
 # Interaction details:
-**Sub System 1**
+Detection
 
-||Sub System 2|Sub System 3|Sub System 4|
+||Collecting|Depositing|Storage|
 |-|-|-|-|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|1|1|1|
+|Data Interaction|1|0|1|
+|Material Interaction|0|1|1|
+|Spatial Interaction|1|1|1|
+
+**Explaination:**
+
+Collecting
+
+||Detection|Depositing |Storage|
+|-|-|-|-|
+|Energy Interaction|1|1|1|
+|Data Interaction|1|0|0|
+|Material Interaction|0|1|1|
+|Spatial Interaction|1|1|1|
 
 **Explaination:**
 
@@ -21,43 +32,27 @@
 
 
 
-**Sub System 2**
+Depositing
 
-||Sub System 1|Sub System 3|Sub System 4|
+||Detection|Collecting|Storage|
 |-|-|-|-|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|1|1|1|
+|Data Interaction|0|0|0|
+|Material Interaction|1|1|1|
+|Spatial Interaction|1|1|1|
 
 **Explaination:**
 
 
 
 
+Storage
 
-**Sub System 3**
-
-||Sub System 1|Sub System 2|Sub System 4|
+||Detection|Collecting|Storage|
 |-|-|-|-|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
-
-**Explaination:**
-
-
-
-
-
-**Sub System 4**
-
-||Sub System 1|Sub System 2|Sub System 3|
-|-|-|-|-|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|-|-|-|
+|Data Interaction|-|-|-|
+|Material Interaction|-|-|-|
+|Spatial Interaction|-|-|-|
 
 **Explaination:**
