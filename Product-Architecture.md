@@ -9,7 +9,7 @@
 |3|Depositing|
 |4|Storage|
 # Interaction details:
-Detection
+**Detection**
 
 ||Collecting|Depositing|Storage|
 |-|-|-|-|
@@ -20,7 +20,7 @@ Detection
 
 **Explaination:**
 
-Collecting
+**Collecting**
 
 ||Detection|Depositing |Storage|
 |-|-|-|-|
@@ -35,7 +35,7 @@ Collecting
 
 
 
-Depositing
+**Depositing**
 
 ||Detection|Collecting|Storage|
 |-|-|-|-|
@@ -49,7 +49,7 @@ Depositing
 
 
 
-Storage
+**Storage**
 
 ||Detection|Collecting|Storage|
 |-|-|-|-|
