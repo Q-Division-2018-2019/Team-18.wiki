@@ -43,26 +43,26 @@ Pyramidal Mesh
 |Rate of cleaning|-9|Single arm associated with many task|
 |Self movable|-8|Usage of tyres hinders the speed|
 |Ease of use|+7|All the work is done by a single arm so no complicated process is involved and can be used easily|
-|Long lasting battery|+6|3 motors are used in the arm whivch does not consume much power|
-|Quality of material|+12|arm,mesh and motors are the mainly used parts which are easily available|
+|Long lasting battery|+6|3 motors are used in the arm which does not consume much power|
+|Quality of material|+12|Arm,mesh and motors are the mainly used parts which are easily available|
 
 Four arm bot
 
 |Objectives|Score given|Justification|
 |-|-|-|
-|Rate of cleaning|-9|Each arm picks single contaminanat which is a very slow process|
+|Rate of cleaning|-9|Each arm picks single contaminant which is a very slow process|
 |Self movable|+8|Its a small bot and can be made self movable|
 |Ease of use|-7|Each arm has to detect and sense every single contaminant seperately|
 |Long lasting battery|-12|Each arm uses 3 motors which consumes more power |
-|Quality of material|-12|building four arms with sensors is complicated |
+|Quality of material|-12|Building four arms with sensors is complicated |
 
-Conveyer with shovel
+Conveyor with shovel
 
 |Objectives|Score given|Justification|
 |-|-|-|
 |Rate of cleaning|+9|Separate parts are used for every sub function|
 |Self movable|+8|Its a small bot and can be made self movable|
-|Ease of use|+14|Every process takes place separately without any complications|
+|Ease of use|+14|Every process is visible easily and takes place separately without any complications|
 |Long lasting battery|-6|Many subsystems are involved hence requires much energy|
 |Quality of material|+6|All the parts involved are easily available|
 
