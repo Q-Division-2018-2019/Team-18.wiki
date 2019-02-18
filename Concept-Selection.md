@@ -26,7 +26,7 @@
 |_TOTAL_||0|8|-32|31|
 # The best concept selected is:
 
-Conveyer
+**Conveyer**
 
 |Objectives|Score given|Justification|
 |-|-|-|
@@ -36,7 +36,7 @@ Conveyer
 |Long lasting battery|0|***|
 |Quality of material|0|***|
 
-Pyramidal Mesh
+**Pyramidal Mesh**
 
 |Objectives|Score given|Justification|
 |-|-|-|
@@ -46,7 +46,7 @@ Pyramidal Mesh
 |Long lasting battery|+6|3 motors are used in the arm which does not consume much power|
 |Quality of material|+12|Arm,mesh and motors are the mainly used parts which are easily available|
 
-Four arm bot
+**Four arm bot**
 
 |Objectives|Score given|Justification|
 |-|-|-|
@@ -56,7 +56,7 @@ Four arm bot
 |Long lasting battery|-12|Each arm uses 3 motors which consumes more power |
 |Quality of material|-12|Building four arms with sensors is complicated |
 
-Conveyor with shovel
+**Conveyor with shovel**
 
 |Objectives|Score given|Justification|
 |-|-|-|
