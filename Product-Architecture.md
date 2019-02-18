@@ -18,7 +18,7 @@
 |Material Interaction|0|1|1|
 |Spatial Interaction|1|1|1|
 
-**Explaination:**
+
 
 **Collecting**
 
@@ -29,7 +29,7 @@
 |Material Interaction|0|1|1|
 |Spatial Interaction|1|1|1|
 
-**Explaination:**
+
 
 
 
@@ -44,8 +44,6 @@
 |Material Interaction|1|1|1|
 |Spatial Interaction|1|1|1|
 
-**Explaination:**
-
 
 
 
@@ -58,4 +56,3 @@
 |Material Interaction|-|-|-|
 |Spatial Interaction|-|-|-|
 
-**Explaination:**
