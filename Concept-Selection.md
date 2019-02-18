@@ -25,6 +25,7 @@
 |_-SCORE_||0|17|40|6|
 |_TOTAL_||0|8|-32|31|
 # The best concept selected is:
+![](https://user-images.githubusercontent.com/46937115/52929005-7b508280-3368-11e9-8aca-b97999e81109.JPG)
 
 **Conveyer**
 
