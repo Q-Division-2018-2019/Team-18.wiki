@@ -1,5 +1,5 @@
 # Glass Box Representation
-![](https://user-images.githubusercontent.com/46882703/52864911-51793f00-3161-11e9-872c-c37aea96cdef.PNG)
+
 
 # Identified sub systems list:
 |Sl.no|Sub System name|
