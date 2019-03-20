@@ -5,3 +5,9 @@
 1. Storage
 
 ![storage N](https://user-images.githubusercontent.com/46899647/54655517-3e52e980-4ae8-11e9-9a54-4323d5a783c2.PNG)
+
+2. Collecting
+
+
+![collecting N](https://user-images.githubusercontent.com/46899647/54655753-13b56080-4ae9-11e9-9311-95b8fdaee71d.PNG)
+
