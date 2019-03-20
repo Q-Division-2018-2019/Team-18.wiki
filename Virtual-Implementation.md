@@ -24,3 +24,5 @@
 1. Storage
 
 
+![storage flowchart](https://user-images.githubusercontent.com/46899647/54659981-52074b80-4afa-11e9-9448-4a6f82e28436.PNG)
+
