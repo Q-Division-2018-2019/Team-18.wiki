@@ -1,21 +1,21 @@
 ##  Bill of Materials
 ![](https://user-images.githubusercontent.com/46882703/54623190-108e8600-4a91-11e9-9733-4a0a6447d8ca.PNG)
 
-## Circuit
-1. Storage
+## Circuits
+**1. Storage**
 
 ![storage N](https://user-images.githubusercontent.com/46899647/54655517-3e52e980-4ae8-11e9-9a54-4323d5a783c2.PNG)
 
-2. Collecting
+**2. Collecting**
 
 
 ![collecting N](https://user-images.githubusercontent.com/46899647/54655753-13b56080-4ae9-11e9-9311-95b8fdaee71d.PNG)
 
-3. Wheels
+**3. Wheels**
 
 ![Wheels N](https://user-images.githubusercontent.com/46899647/54655873-7f97c900-4ae9-11e9-856b-8b95ee4746c6.PNG)
 
-4. Overall system
+**4. Overall system**
 
 
 ![complete system](https://user-images.githubusercontent.com/46899647/54660259-b8d93480-4afb-11e9-9107-3f940801ba53.PNG)
@@ -23,19 +23,19 @@
 
 ## Flow Charts
 
-1. Storage
+**1. Storage**
 
 
 ![storage flowchart](https://user-images.githubusercontent.com/46899647/54659981-52074b80-4afa-11e9-9448-4a6f82e28436.PNG)
 
-2. Collection
+**2. Collection**
 
 ![locomotion flowchart](https://user-images.githubusercontent.com/46899647/54660028-8549da80-4afa-11e9-8a2f-9d0c17a474c0.PNG)
 
-3. Locomotion
+**3. Locomotion**
 
 ![storage flowchart](https://user-images.githubusercontent.com/46899647/54660151-33558480-4afb-11e9-99e2-8f1a1d7fb56b.PNG)
 
-4. Overall system
+**4. Overall system**
 
 
