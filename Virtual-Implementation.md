@@ -29,3 +29,9 @@
 2. Collection
 
 ![locomotion flowchart](https://user-images.githubusercontent.com/46899647/54660028-8549da80-4afa-11e9-8a2f-9d0c17a474c0.PNG)
+
+3. Locomotion
+
+![storage flowchart](https://user-images.githubusercontent.com/46899647/54660151-33558480-4afb-11e9-99e2-8f1a1d7fb56b.PNG)
+
+
