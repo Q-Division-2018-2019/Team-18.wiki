@@ -1,0 +1,1 @@
+According to the need statement the problem to be solved was cleaning the beach. The few problems identified and faced  while preparing the bot for the need statement were sustainability i.e 
