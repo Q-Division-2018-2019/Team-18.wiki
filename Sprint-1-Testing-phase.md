@@ -1,1 +1,2 @@
-# Functionality test reeport:
+# Functionality Test Report-Locomotion
+The functionality of this phase is to make the bot move freely as required in all the possible direction. It requires motions like forward, backward, right and along with 360 degree rotation. For efficient movement of the bot by holding the weight of the bot, 30 rpm motors are sufficient in all the worst cases. Since there are 4 motors used for the bot , 2 relays each connecting two motors of same side can be placed in-order  to maintain the sync in movement of the wheels.
