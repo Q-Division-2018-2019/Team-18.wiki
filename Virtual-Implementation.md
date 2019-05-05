@@ -35,3 +35,6 @@
 **3. Locomotion**
 
 ![storage flowchart](https://user-images.githubusercontent.com/46899647/54660151-33558480-4afb-11e9-99e2-8f1a1d7fb56b.PNG)
+
+**4. Circuiting**
+![](https://user-images.githubusercontent.com/46882703/57198380-b178c800-6f8f-11e9-9ff3-4290f0d732fe.jpg)
