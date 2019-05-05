@@ -1,9 +1,9 @@
 # Name of the sub system: _Storage_
 # Fabrication plan: 
-The storage box is made up of 3mm foam sheet.
+The storage box is made up of 3mm foam sheet.It can be replaced easily when it gets full.
 
-# SUB SYSTEM INTERACTION :
- Interaction aspect details:There is a spatial interaction between the sub system 2 and sub system 1.There is data interaction between sub syetem 2 and subs system 3.
+# Interaction aspect details:
+There is a spatial interaction between the sub system 2 and sub system 1.There is data interaction between sub syetem 2 and subsystem 3.The storage box is placed in such a way that when the showel is rotated for 90 degrees the trash exactly falls in it.There is proper alignment between the shovel and the storage box.
 
 
 
