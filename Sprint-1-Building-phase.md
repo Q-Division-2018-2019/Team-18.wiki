@@ -3,7 +3,7 @@
   1. We have used four 30-rpm dc geared motors for movement. There are 2 two channeled relays to drive these motors.
   2. The motors are attached to the chassis by motor clamps.
 # Interaction Details:
-  1.  All the four dc motors comprise this particular subsystem and there is Data flow from the Sensing subsystem to the motors(The bot moves forward only if the trash is detected).
+  1.  All the four dc motors comprise this particular subsystem and they rotate on users command(Motion of the bot is controlled by the user using bluetooth).
   2. There will be flow of energy from the battery to the motors.
 
 ###  Materials used in this subsystem
