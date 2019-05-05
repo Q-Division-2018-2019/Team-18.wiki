@@ -1,4 +1,4 @@
-# Name of the sub system: Storage
+# Name of the sub system: _Storage_
 # Fabrication plan:
 # Interaction aspect details:
 
