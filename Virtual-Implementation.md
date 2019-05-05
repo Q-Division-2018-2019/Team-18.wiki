@@ -9,7 +9,8 @@
 **2. Collecting**
 
 
-![collecting N](https://user-images.githubusercontent.com/46899647/54655753-13b56080-4ae9-11e9-9311-95b8fdaee71d.PNG)
+![final collecting circuit](https://user-images.githubusercontent.com/46899647/57199398-1e925a80-6f9c-11e9-8fdb-263be9c19446.PNG)
+
 
 **3. Wheels**
 
