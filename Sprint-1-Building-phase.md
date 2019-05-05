@@ -1,6 +1,6 @@
 # Sub system name: _Locomotion_
  Fabrication
-  1. We have used four 60-rpm dc geared motors for movement. There are four two channeled relays to drive these motors.
+  1. We have used four 30-rpm dc geared motors for movement. There are four two channeled relays to drive these motors.
   2. The motors are attached to the chassis by motor clamps.
 Interaction Details
   1.  All the four dc motors comprise this particular subsystem and there is Data flow from the Sensing subsystem to the motors(The bot moves forward only if the trash is detected).
@@ -15,8 +15,6 @@ Interaction Details
 3.|Motor Clamps|4|To attach the motors to the chassis|
 4.|Wheels with rubber grip|4|Wheels|
 
-# Fabrication plan:
-# Interaction aspect details:
 # Program:
 ![loco 1](https://user-images.githubusercontent.com/46899647/57198826-27336280-6f95-11e9-829b-74b44a6f2fb0.PNG)
 ![Loco 2](https://user-images.githubusercontent.com/46899647/57198844-606bd280-6f95-11e9-8acc-cc39560abea0.PNG)
