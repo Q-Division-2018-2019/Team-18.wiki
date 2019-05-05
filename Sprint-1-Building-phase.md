@@ -1,5 +1,6 @@
-# Sub system name:
+# Sub system name: _Locomotion_
+ 
 # Fabrication plan:
-# Interaaction aspect details:
+# Interaction aspect details:
 # Program:
 # Photo:
