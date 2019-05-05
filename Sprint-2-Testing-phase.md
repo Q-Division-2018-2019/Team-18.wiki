@@ -1,1 +1,2 @@
-# Functionality test report:
+# Functionality test report: Collecting
+This sprint requires a mechanism which can lift the waste products besides collecting it from the ground.A customised shovel is prepared for this  which has an elevation of 3-5 degrees from the ground. The shovel needs to be perforated in-order to reduce the load on the shovel as well as to only collect the waste product leaving down the sand. the shovel is lifted up by a 30 rpm motor through worm and worm mechanism. 
