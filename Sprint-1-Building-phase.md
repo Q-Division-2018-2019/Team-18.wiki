@@ -11,7 +11,7 @@ Interaction Details
 |Sl.no.|Material|Quantity|Description|
 |-|-|-|-|
 1.|DC-Geared motors|4|30 rpm|	
-2.|Battery|1|12V,1.3Amps|Lead Acid Battery|
+2.|Battery|1|12V Battery|
 3.|Motor Clamps|4|To attach the motors to the chassis|
 4.|Wheels with rubber grip|4|Wheels|
 
