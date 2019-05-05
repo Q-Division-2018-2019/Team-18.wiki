@@ -1,6 +1,6 @@
 # Name of the sub system :_Collecting_
 # Fabrication : 
-In order to collect the trash we have made use of worm and worm gear mechanism which picks with the help of perforated metallic shovel stores in the bin.
+In order to collect the trash we have made use of worm and worm gear mechanism which picks with the help of perforated metallic shovel and stores in the bin.
 
 # Interaction Details :
  Since waste flows from collecting unit to storage unit, there is material flow between these two sub systems. As there is a link between these two sub systems, there is a spatial arrangement.
