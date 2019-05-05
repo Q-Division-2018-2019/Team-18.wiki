@@ -1,2 +1,2 @@
 # Functionality test report:-Storage 
-This sprint requires a self sufficient storage box which can hold the weight of all the waste being collected in the it. The placing of the bot should be such that the waste exactly drops into the box right from the shovel . Customising the storage box as required to achieve a proper sync between the collecting phase an d the storage phase is necessary. 
+This sprint requires a self sufficient storage box which can hold the weight of all the waste being collected in it. The placing of the bot should be such that the waste exactly drops into the box right from the shovel . Customising the storage box as required to achieve a proper sync between the collecting phase and the storage phase is necessary. 
