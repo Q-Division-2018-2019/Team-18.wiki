@@ -1,4 +1,4 @@
-# Name of the sub system :Collecting
+# Name of the sub system :_Collecting_
 # Fabrication plan:
 # Interaction aspect details:
 # Program:
