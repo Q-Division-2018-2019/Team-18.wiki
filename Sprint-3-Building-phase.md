@@ -1,7 +1,7 @@
 # Name of the sub system: _Storage_
 # Fabrication plan: 
-The storage box is made up of 3mm foam sheet.It can be replaced easily when it gets full.
-* Cutting of 3mm foam sheet into desired dimension 
+The storage box is made up of 4mm foam sheet.It can be replaced easily when it gets full.
+* Cutting of 4mm foam sheet into desired dimension 
 * Drilling holes for fabrication
 * Installing L-clamps for DC motors’ alignment.
 * Fixing dc motors to L-clamps.
