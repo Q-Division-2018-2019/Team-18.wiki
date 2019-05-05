@@ -13,7 +13,8 @@
 
 **3. Wheels**
 
-![Wheels N](https://user-images.githubusercontent.com/46899647/54655873-7f97c900-4ae9-11e9-856b-8b95ee4746c6.PNG)
+![final locomotion circuit](https://user-images.githubusercontent.com/46899647/57199382-e4c15400-6f9b-11e9-812a-fd049073f708.PNG)
+
 
 **4. Overall system**
 
